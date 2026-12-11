@@ -1,0 +1,34 @@
+[
+    {
+        "student_id": "S001",
+        "roll_no": "AI-001",
+        "name": "Ayesha Khan",
+        "class_name": "BS AI",
+        "semester": "3",
+        "department": "Artificial Intelligence"
+    },
+    {
+        "student_id": "S002",
+        "roll_no": "AI-002",
+        "name": "Hassan Ali",
+        "class_name": "BS AI",
+        "semester": "3",
+        "department": "Artificial Intelligence"
+    },
+    {
+        "student_id": "S003",
+        "roll_no": "AI-003",
+        "name": "Zara Ahmed",
+        "class_name": "BS AI",
+        "semester": "3",
+        "department": "Artificial Intelligence"
+    },
+    {
+        "student_id": "S004",
+        "roll_no": "AI-004",
+        "name": "Usman Raza",
+        "class_name": "BS AI",
+        "semester": "3",
+        "department": "Artificial Intelligence"
+    }
+]

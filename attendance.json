@@ -1,0 +1,32 @@
+[
+    {
+        "student_id": "S001",
+        "date": "2026-12-06",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-06",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-06",
+        "status": "Late"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-06",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-05",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-05",
+        "status": "Present"
+    }
+]
